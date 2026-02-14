@@ -128,13 +128,13 @@ Example screenshots of the running application:
 
 ### Main interface
 
-![Main interface](screenshots/ui%20ss.bmp)
+![Main interface with results](ui%20ss.bmp)
 
 *Document upload sidebar and chat area.*
 
 ### Results / document Q&A
 
-![Document Q&A results](screenshots/doc.bmp)
+![Document](doc.bmp)
 
 *Example question, answer with similarity score and source citation.*
 
