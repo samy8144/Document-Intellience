@@ -1,0 +1,14 @@
+# Document Intelligence - Python dependencies
+# Python 3.11+
+
+streamlit>=1.31.0
+sentence-transformers>=2.3.1
+faiss-cpu>=1.7.4
+groq>=0.4.2
+python-dotenv>=1.0.0
+numpy>=1.24.0
+pandas>=2.0.0
+Pillow>=10.0.0
+
+# Optional: install Unstructured for document parsing (PDF, DOCX, images)
+# pip install -e "path/to/unstructured[pdf,docx,image]"

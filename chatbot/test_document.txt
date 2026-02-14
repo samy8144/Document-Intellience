@@ -1,0 +1,26 @@
+Sample Document for Testing
+
+This is a test document for the Document Intelligence Chatbot.
+
+About the Project:
+The chatbot uses RAG (Retrieval-Augmented Generation) to answer questions about uploaded documents.
+
+Technical Stack:
+- Python and Streamlit for the interface
+- Unstructured.io for document parsing
+- FAISS for vector similarity search  
+- SentenceTransformers for embeddings
+- Groq API with llama-3.1-8b-instant for AI responses
+
+Key Features:
+1. Multi-format support (PDF, DOCX, TXT, HTML, images)
+2. Smart chunking strategy
+3. Similarity threshold to prevent hallucinations
+4. Context retrieval and source citation
+
+Example Questions:
+- What is this project about?
+- What technologies are used?
+- How does it prevent hallucinations?
+
+This simple text file processes much faster than PDFs and is good for testing!

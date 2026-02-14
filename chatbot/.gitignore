@@ -1,0 +1,19 @@
+# Add this file to ignore temporary files and sensitive data
+.env
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.vscode/
+.idea/
+.DS_Store
+data/uploads/*
+!data/uploads/.gitkeep
+*.log
